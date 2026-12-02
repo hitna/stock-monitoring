@@ -31,7 +31,7 @@
 
 ## 対象銘柄（2026-12-02初版）
 
-初版は、2026-12-02の Claude・Gemini の調査に基づき、Claude が個別ファイルを作成した14銘柄を対象としています。監視対象38銘柄のうち、残り24銘柄はまだファクトシートがありません。各AIの調査が進み次第、追加します。
+初版は、2026-12-02の Claude・Gemini の調査に基づき、Claude が個別ファイルを作成した14銘柄を対象としています。2026-12-02 17時のまとめで、ChatGPT 2026-12-02レポートの内容を14シートへ追加反映し、Gemini・ChatGPT の調査に基づく6銘柄（8035、6981、7011、6503、2802、4502）のシートを新規作成しました。監視対象38銘柄のうち、残り18銘柄はまだファクトシートがありません。各AIの調査が進み次第、追加します。
 
 | コード | 銘柄 | 区分 | 出典（2026-12-02） |
 | --- | --- | --- | --- |
@@ -49,8 +49,14 @@
 | 8267 | イオン | 保有中 | claude/stocks/8267.md、gemini/2026-12-02.md |
 | 9432 | 日本電信電話（NTT） | 保有中 | claude/stocks/9432.md、gemini/2026-12-02.md |
 | 9433 | KDDI | 購入検討 | claude/stocks/9433.md、gemini/2026-12-02.md |
+| 8035 | 東京エレクトロン | 購入検討 | gemini/2026-12-02.md、chatgpt/daily/2026-12-02.md、chatgpt/stocks/8035.md |
+| 6981 | 村田製作所 | 購入検討 | gemini/2026-12-02.md、chatgpt/daily/2026-12-02.md、chatgpt/stocks/6981.md |
+| 7011 | 三菱重工業 | 購入検討 | gemini/2026-12-02.md、chatgpt/daily/2026-12-02.md、chatgpt/stocks/7011.md |
+| 6503 | 三菱電機 | 購入検討 | gemini/2026-12-02.md、chatgpt/daily/2026-12-02.md、chatgpt/stocks/6503.md |
+| 2802 | 味の素 | 購入検討 | gemini/2026-12-02.md、chatgpt/daily/2026-12-02.md、chatgpt/stocks/2802.md |
+| 4502 | 武田薬品工業 | 購入検討 | gemini/2026-12-02.md、chatgpt/daily/2026-12-02.md、chatgpt/stocks/4502.md |
 
-区分は `shared/watchlist.csv`・`shared/portfolio.md` によります。
+区分は `shared/watchlist.csv`・`shared/portfolio.md` によります。2026-12-02 17時のまとめで、14シートへ ChatGPT 2026-12-02レポートの内容を追加反映しました（出典：`chatgpt/daily/2026-12-02.md`、各 `chatgpt/stocks/XXXX.md`）。
 
 ## 注意事項
 
